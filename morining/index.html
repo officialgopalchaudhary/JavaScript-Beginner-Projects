@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+</head>
+<body>
+    <h2 id="demo">Welcome</h2>
+    <button onclick="morning()">Morning</button>
+    <button onclick="evening()">Evening</button>
+    <button onclick="night()">Night</button>
+    <script>
+        function morning() {
+            document.getElementById("demo").innerHTML = "<b>Hello Good Morning</b>"
+            document.body.style.backgroundColor = "yellow"
+            document.body.style.color = "black" 
+        }
+        function evening() {
+            document.getElementById("demo").innerHTML = "<b>Hello Good Evening</b>"
+            document.body.style.backgroundColor = "skyblue"
+            document.body.style.color = "black"
+        }
+        function night() {
+            document.getElementById("demo").innerHTML = "<b>Hello Good Night</b>"
+            document.body.style.backgroundColor = "navy"
+            document.body.style.color = "white"
+        }
+        
+    </script>
+</body>
+</html>
